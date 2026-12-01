@@ -37,8 +37,8 @@
 
   <g transform="translate(24, 48)">
     <text x="0" y="14" class="label">CURRENT STREAK</text>
-    <text x="0" y="42" class="hero">2 <tspan font-size="14" font-weight="500">days</tspan></text>
-    <text x="0" y="58" class="subtext">Nov 28 — Nov 29, 2026</text>
+    <text x="0" y="42" class="hero">0 <tspan font-size="14" font-weight="500">days</tspan></text>
+    <text x="0" y="58" class="subtext">—</text>
   </g>
 
   <g transform="translate(230, 48)">
