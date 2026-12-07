@@ -19,7 +19,7 @@
   &nbsp;
   <a href="https://leetcode.com/u/RAJ-58" target="_blank"><img src="social-leetcode.svg" width="40" height="40" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://codeforces.com/profile/Raj0106" target="_blank"><img src="social-codeforces.svg" width="40" height="40" alt="Codeforces" /></a>
+  <a href="https://codeforces.com/profile/SobelFilter" target="_blank"><img src="social-codeforces.svg" width="40" height="40" alt="Codeforces" /></a>
 </p>
 
 </div>
